@@ -1,28 +1,52 @@
-# Hola, soy Alonso Almerco 👋
+Hola, soy Alonso Almerco Ramírez 👋
 
-He enfocado mi carrera en el desarrollo **Backend y Frontend**, con un interés creciente en **Ciberseguridad e Inteligencia Artificial**. Mi objetivo es construir software que genere un impacto positivo en las personas mediante código limpio y eficiente.
+Backend Developer (Java & Spring Boot) · Estudiante de Ingeniería de Software (7mo Ciclo)
 
-### 🚀 Sobre mí
-- 📍 Lima, Perú
-- 🎓 Estudiante de Ingeniería de Software
-- 🎯 Busco crear soluciones innovadoras y seguras.
-- 🔗 [LinkedIn](https://www.linkedin.com/in/alonso-almerco-27b8a1313) | 🌐 [Mi Portafolio](https://alonsolmzportafolio.vercel.app/)
+📍 Lima, Perú · 🎓 Universidad Tecnológica del Perú (UTP)
 
----
+LinkedIn
+Portafolio
+GitHub
 
-### 💻 I code with
+👨‍💻 Sobre mí
 
-| Frontend | Backend & Data | Tools |
-| :--- | :--- | :--- |
-| ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) | ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) |
-| ![JavaScript](https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) | ![SQL](https://img.shields.io/badge/sql-%2307405e.svg?style=for-the-badge&logo=postgresql&logoColor=white) | ![VS Code](https://img.shields.io/badge/VSCode-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white) |
+Construyo APIs RESTful escalables, seguras y mantenibles con Java, Spring Boot y PostgreSQL, aplicando arquitectura en capas, autenticación stateless con JWT / Spring Security y documentación OpenAPI / Swagger. También tengo experiencia en Python (Flask, Pandas, NumPy) y desarrollo frontend moderno.
 
----
+🔭 Actualmente desarrollando backends en Java 17/21 + Spring Boot 3 y perfeccionando prácticas de Docker y Ciberseguridad.
+🌱 Profundizando en arquitectura limpia, testing con JUnit/Mockito y seguridad en APIs.
+🎯 Abierto a oportunidades de Prácticas Pre-Profesionales / Junior Backend Developer.
+🚀 Proyectos Destacados
+Proyecto	Descripción	Stack Principal
+🏦 api-banco-lmz	API RESTful bancaria con autenticación JWT, validación de datos y documentación OpenAPI.	Java 17 Spring Boot 3.3 Spring Security JWT PostgreSQL Swagger
+📦 java-opp-core	Sistema de gestión de inventarios, compras y ventas con arquitectura Controller-Service-Repository.	Java 19 Spring Boot 3.2 Spring Data JPA OpenAPI H2
+🎮 NEXUS ARENA	Motor de matchmaking competitivo 5v5 multiparadigma con dashboard analítico en tiempo real.	Python Flask NumPy Pandas Chart.js SonarQube
+🏬 Backend_Algoritmos	Backend de administración de stock con mapeo de DTOs y persistencia relacional.	Java 21 Spring Boot 3.2 PostgreSQL MapStruct
+🛠️ Stack Tecnológico
 
-### 📊 My GitHub Stats
+Backend & Datos
+Java
+Spring Boot
+Spring Security
+Python
+Flask
+PostgreSQL
+Hibernate
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=alonsolmz&show_icons=true&theme=tokyonight&count_private=true" alt="Alonso's Stats" />
-  <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=alonsolmz&layout=compact&theme=tokyonight&langs_count=8" alt="Top Languages" />
-</div>
+Frontend
+JavaScript
+TypeScript
+React
+Astro
+HTML5
+CSS3
+
+DevOps, Calidad & Redes
+Docker
+Git
+Linux
+Swagger
+SonarQube
+
+📊 Estadísticas de GitHub
+GitHub Stats
+Top Languages
